@@ -11,7 +11,7 @@ COPY api/package*.json ./
 RUN npm install
 WORKDIR /var/www/
 COPY ./ ./
-COPY --from=frontend-builder /app/dist/ ./src/
+COPY --from=frontend-builder /app/dist/ ./api/src/
 EXPOSE 8000
 WORKDIR /var/www/api/
 CMD ["node", "app.js"]
