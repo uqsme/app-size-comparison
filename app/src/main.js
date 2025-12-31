@@ -3,10 +3,10 @@ import axios from "axios";
 
 const fetchFiles = async () => {
   try {
-    const response = await axios.get("http://localhost:8000/api/files");
+    const response = await axios.get("api/files");
     return response.data;
   } catch (error) {
-    console.error("Failed to fetch GitHub stars:", error);
+    console.error("Failed to fetch file size:", error);
     return [];
   }
 };

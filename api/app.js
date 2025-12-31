@@ -18,6 +18,10 @@ app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "src/index.html"));
 });
 
+app.get("/up", (req, res) => {
+  res.sendStatus(200);
+});
+
 app.use("/api", getRoutes);
 
 app.listen(PORT, () => {

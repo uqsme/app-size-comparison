@@ -31,6 +31,7 @@ const filesController = async (_, res) => {
         size: await getSize("../applications/vanilla/app.js"),
       },
       { name: "HMPL", size: await getSize("../applications/hmpl/app.js") },
+      { name: "React", size: await getSize("../applications/react/app.jsx") },
     ].sort((a, b) => a.size - b.size);
     res.send(files);
   } catch (error) {
