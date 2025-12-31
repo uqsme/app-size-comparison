@@ -5,3 +5,4 @@ config
 node_modules
 dist
 .DS_Store
+.kamal
